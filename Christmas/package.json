@@ -1,0 +1,7 @@
+{
+  "name": "christmas_story",
+  "private": true,
+  "scripts": {"build": "esbuild scene.js --bundle --minify --outfile=evening.js && node portable.mjs"},
+  "dependencies": {"three": "0.170.0"},
+  "devDependencies": {"esbuild": "0.25.4"}
+}
